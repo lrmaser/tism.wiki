@@ -1,1 +1,1 @@
-Welcome to the tism wiki!
+# Welcome to the tism wiki!

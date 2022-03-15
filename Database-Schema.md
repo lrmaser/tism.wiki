@@ -1,4 +1,4 @@
-![Tism Schema](https://user-images.githubusercontent.com/92398763/158270840-e6611274-4b6f-428b-a0ab-7dd4dba296af.png)
+![Tism Schema](https://user-images.githubusercontent.com/92398763/158476069-1730806d-a156-4779-a459-891e36e076c2.png)
 
 
 ## Users
@@ -53,11 +53,10 @@
 
 ### User Special Interests
 
-| Column Name         | Data Type | Details                          |
-| ------------------- | --------- | -------------------------------- |
-| id                  | integer   | primary key, not null            |
-| user_id             | integer   | foreign key, not null            |
-| special_interest_id | integer   | foreign key, not null            |
+| Column Name         | Data Type | Details                            |
+| ------------------- | --------- | ---------------------------------- |
+| user_id             | integer   | primary key, foreign key, not null |
+| special_interest_id | integer   | primary key, foreign key, not null |
 
 * Joins `users` table with `special_interests` table
 
@@ -77,10 +76,9 @@
 
 ### User Stim Aids
 
-| Column Name         | Data Type | Details                          |
-| ------------------- | --------- | -------------------------------- |
-| id                  | integer   | primary key, not null            |
-| user_id             | integer   | foreign key, not null            |
-| stim_aid_id         | integer   | foreign key, not null            |
+| Column Name         | Data Type | Details                            |
+| ------------------- | --------- | ---------------------------------- |
+| user_id             | integer   | primary key, foreign key, not null |
+| stim_aid_id         | integer   | primary key, foreign key, not null |
 
 * Joins `users` table with `stim_aids` table

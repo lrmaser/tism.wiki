@@ -4,8 +4,12 @@
 ## Login Modal
 * POST `/api/auth/login`
 
-## Post Detail/Comments
+## Post Details
 * GET `/posts/:id`
+* PUT `/posts/:id`
+* DELETE `/posts/:id`
+
+## Comments
 * GET `/posts/:id/comments`
 * POST `/posts/:id/comments`
 * PUT `/comments/:id`

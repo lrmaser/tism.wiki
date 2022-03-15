@@ -4,7 +4,8 @@
 ## Login Modal
 * POST `/api/auth/login`
 
-## Comments
+## Post Detail/Comments
+* GET `/posts/:id`
 * GET `/posts/:id/comments`
 * POST `/posts/:id/comments`
 * PUT `/comments/:id`

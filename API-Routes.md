@@ -5,6 +5,7 @@
 * POST `/api/auth/login`
 
 ## Post Details
+* POST `/posts`
 * GET `/posts/:id`
 * PUT `/posts/:id`
 * DELETE `/posts/:id`

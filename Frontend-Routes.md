@@ -3,6 +3,7 @@
 
 ## Posts
 * GET `/posts`
+* POST `/posts/new`
 
 ## User Profiles
 * GET `/profiles/:id`

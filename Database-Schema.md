@@ -1,4 +1,4 @@
-![Tism Schema](https://user-images.githubusercontent.com/92398763/158476069-1730806d-a156-4779-a459-891e36e076c2.png)
+![Tism Schema](https://user-images.githubusercontent.com/92398763/159041845-6a1448eb-f6e5-4dac-99c9-a27bfe035f4b.png)
 
 
 ## Users
@@ -48,17 +48,10 @@
 | Column Name     | Data Type | Details                          |
 | --------------- | --------- | -------------------------------- |
 | id              | integer   | primary key, not null            |
+| user_id         | integer   | foreign key, not null            |
 | name            | string    | maxLength: 50, not null          |
 
-
-### User Special Interests
-
-| Column Name         | Data Type | Details                            |
-| ------------------- | --------- | ---------------------------------- |
-| user_id             | integer   | primary key, foreign key, not null |
-| special_interest_id | integer   | primary key, foreign key, not null |
-
-* Joins `users` table with `special_interests` table
+* `user_id` references `users` table
 
 
 ## Stim Aids
@@ -66,12 +59,15 @@
 | Column Name         | Data Type | Details                          |
 | ------------------- | --------- | -------------------------------- |
 | id                  | integer   | primary key, not null            |
+| owner_id            | integer   | foreign key, not null            |
 | name                | string    | maxLength: 50, not null          |
 | description         | text      | not null                         |
 | noise_rating        | integer   |                                  |
 | chew_rating         | integer   |                                  |
 | texture_rating      | integer   |                                  |
 | consistency_rating  | integer   |                                  |
+
+* `owner_id` references `users` table
 
 
 ### User Stim Aids

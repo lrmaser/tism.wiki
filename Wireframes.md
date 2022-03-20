@@ -4,7 +4,7 @@
 ## Posts Page
 ![Posts Page](https://user-images.githubusercontent.com/92398763/158308268-9c790d79-4764-46df-a0e1-4351ffb71e0a.png)
 
-## Post Detail/Comments Modal
+## Post Detail/Comments Page
 ![Post Detail-Comments Modal](https://user-images.githubusercontent.com/92398763/158308319-f28c7da1-6723-4860-8cee-675ba061bd2b.png)
 
 ## User Profile Page

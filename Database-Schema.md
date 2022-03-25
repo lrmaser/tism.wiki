@@ -1,4 +1,4 @@
-![Tism Schema](https://user-images.githubusercontent.com/92398763/159041845-6a1448eb-f6e5-4dac-99c9-a27bfe035f4b.png)
+![Tism Schema](https://user-images.githubusercontent.com/92398763/160046442-087ad3cb-3cc5-49df-84c6-ab4135a29a10.png)
 
 
 ## Users
@@ -60,6 +60,7 @@
 | ------------------- | --------- | -------------------------------- |
 | id                  | integer   | primary key, not null            |
 | owner_id            | integer   | foreign key, not null            |
+| image_url           | text      | not null                         |
 | name                | string    | maxLength: 50, not null          |
 | description         | text      | not null                         |
 | noise_rating        | integer   |                                  |

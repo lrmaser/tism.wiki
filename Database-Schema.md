@@ -1,4 +1,4 @@
-![Tism Schema](https://user-images.githubusercontent.com/92398763/160046442-087ad3cb-3cc5-49df-84c6-ab4135a29a10.png)
+![Tism Schema](https://user-images.githubusercontent.com/92398763/163736195-88d340b0-7648-44c2-b50b-d4173d095914.png)
 
 
 ## Users
@@ -71,7 +71,7 @@
 * `owner_id` references `users` table
 
 
-### User Stim Aids
+### Favorite Stim Aids
 
 | Column Name         | Data Type | Details                            |
 | ------------------- | --------- | ---------------------------------- |

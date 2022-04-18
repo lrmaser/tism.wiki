@@ -1,4 +1,5 @@
-![Tism Schema](https://user-images.githubusercontent.com/92398763/163736195-88d340b0-7648-44c2-b50b-d4173d095914.png)
+![Tism Schema](https://user-images.githubusercontent.com/92398763/163749731-54635668-ccfa-4b89-887c-bbadbb81baea.png)
+
 
 
 ## Users
@@ -71,11 +72,13 @@
 * `owner_id` references `users` table
 
 
-### Favorite Stim Aids
+## Favorite Stim Aids
 
 | Column Name         | Data Type | Details                            |
 | ------------------- | --------- | ---------------------------------- |
-| user_id             | integer   | primary key, foreign key, not null |
-| stim_aid_id         | integer   | primary key, foreign key, not null |
+| id                  | integer   | primary key, not null              |
+| user_id             | integer   | foreign key, not null              |
+| stim_aid_id         | integer   | foreign key, not null              |
 
-* Joins `users` table with `stim_aids` table
+* `user_id` references `users` table
+* `stim_aid_id` references `stim_aids` table
